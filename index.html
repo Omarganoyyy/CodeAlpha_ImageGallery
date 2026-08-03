@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3-Card Carousel Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="gallery-container">
+    <header class="gallery-header">
+      <h1>Photo Gallery</h1>
+      <!-- Category Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="architecture">Architecture</button>
+        <button class="filter-btn" data-category="food">Food</button>
+      </div>
+    </header>
+
+    <!-- Carousel Wrapper with Side Navigation Arrows -->
+    <div class="carousel-wrapper">
+      <button class="carousel-btn prev-slide" id="prevSlide">&#10094;</button>
+
+      <div class="slider-viewport">
+        <main class="image-grid" id="imageGrid">
+          <!-- 12 Total Gallery Items -->
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Foggy Mountain" />
+            <div class="overlay"><span>Foggy Mountain</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="architecture">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Modern Building" />
+            <div class="overlay"><span>Modern Architecture</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Gourmet Dish" />
+            <div class="overlay"><span>Gourmet Dish</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="Autumn Forest" />
+            <div class="overlay"><span>Autumn Forest</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="architecture">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Skyscraper View" />
+            <div class="overlay"><span>Skyscraper View</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" alt="Fresh Pizza" />
+            <div class="overlay"><span>Fresh Pizza</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Tropical Beach" />
+            <div class="overlay"><span>Tropical Beach</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="architecture">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Modern Villa" />
+            <div class="overlay"><span>Modern Villa</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Sushi Platter" />
+            <div class="overlay"><span>Sushi Platter</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Alpine Peaks" />
+            <div class="overlay"><span>Alpine Peaks</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="architecture">
+            <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=800&q=80" alt="Classic Bridge" />
+            <div class="overlay"><span>Classic Bridge</span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="Berry Pancakes" />
+            <div class="overlay"><span>Berry Pancakes</span></div>
+          </div>
+        </main>
+      </div>
+
+      <button class="carousel-btn next-slide" id="nextSlide">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close-btn">&times;</span>
+    <button class="nav-btn prev-btn">&#10094;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Enlarged view" />
+      <p id="lightbox-caption"></p>
+    </div>
+    <button class="nav-btn next-btn">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
